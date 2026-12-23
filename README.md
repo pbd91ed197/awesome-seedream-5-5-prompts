@@ -36,7 +36,7 @@ Seedream 5.5 is ByteDance Seedream 5.5 for photoreal detail and cinematic color.
 
 - **63** prompts in this collection
 - **9** Category
-- Last updated: 2026-12-22
+- Last updated: 2026-12-23
 - apimart.ai/model/seedream-5-5
 
 ## Browse by Category
